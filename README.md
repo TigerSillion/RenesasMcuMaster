@@ -10,7 +10,7 @@
 
 ## 1. 我们到底做了什么？
 
-![WPF 数据路径](docs/images/desktop-pipeline.svg)
+![WPF 数据路径](docs/images/desktop-pipeline-zh.svg)
 
 | 功能 | 当前实现 | 不能混淆的边界 |
 |---|---|---|
@@ -87,7 +87,7 @@ UART 只是连续字节流。PC 每次收到的块大小由操作系统/驱动�
 
 ### RForge v1 的 10 字节开销
 
-![RForge 示例帧](docs/images/rforge-frame.svg)
+![RForge 示例帧](docs/images/rforge-frame-zh.svg)
 
 [完整协议说明](docs/protocol/rforge_uart_debug_protocol_v1.md)；实现见 [RForgeBinaryParser](src-dotnet/RenesasForge.Protocol/Parsers/RForgeBinaryParser.cs)、[CRC16](src-dotnet/RenesasForge.Protocol/Crc16Ccitt.cs)、[RX C 构帧](mcu_sdk/rx_minimal/rforge_protocol.c)。
 
@@ -192,7 +192,7 @@ BA 61
 
 ## 6. 921600 波特率真的够吗？算一下再去测
 
-![串口预算与录制格式](docs/images/record-throughput.svg)
+![串口预算与录制格式](docs/images/record-throughput-zh.svg)
 
 假设 8N1、无额外间隔及开销，每 byte 占 10 bit，RForge stream frame = 10 B 通用帧头尾 + 8 B timestamp + 6N B 通道 = 18+6N 字节。
 
